@@ -136,10 +136,6 @@ The `Game.sol` contract handles:
 - **Modern Tooling** - Foundry, wagmi v2, TailwindCSS, ESLint
 - **UX Patterns** - Loading states, toast notifications, responsive design
 
-## License
-
-This project is for demonstration purposes only.
-
 ---
 
 Built by MBrock29.eth | [LinkedIn](https://www.linkedin.com/in/michael-brock-48909998/)
